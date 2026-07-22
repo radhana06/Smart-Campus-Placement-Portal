@@ -26,7 +26,7 @@ Technologies Used
 
 📂 Project Structure
 
-```
+
 SmartPlacementPortal/
 │
 ├── src/
@@ -38,7 +38,7 @@ SmartPlacementPortal/
 │
 ├── lib/
 └── README.md
-```
+
 
 🗄️ Database Tables
 
@@ -58,7 +58,7 @@ SmartPlacementPortal/
 
 📋 Menu
 
-```
+
 ========== SMART CAMPUS PLACEMENT PORTAL ==========
 
 1. Add Student
@@ -70,7 +70,7 @@ SmartPlacementPortal/
 7. Apply For Job
 8. View Applications
 9. Exit
-```
+
 
 📚 Learning Outcomes
 
